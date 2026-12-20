@@ -122,6 +122,10 @@ Example filenames:
 
 # Version history
 
+## Version 3.0.1 (December 19th, 2026)
+* Fixed every dump failing with Windows error 87 on older versions of Windows, such as Windows 8.1 and Server 2012 R2.
+* Error messages now name the output folder that could not be used and the actual cause.
+
 ## Version 3.0.0 (October 2nd, 2026)
 * Fixed oversized and empty dumps, and improved section and import reconstruction.
 * Improved entrypoint recovery.
